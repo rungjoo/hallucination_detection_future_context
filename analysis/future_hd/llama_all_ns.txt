@@ -1,0 +1,18 @@
+데이터세트: selfcheckgpt
+defaultdict(<function main.<locals>.<lambda> at 0x7fb3535ac1f0>, {'Llama3.1': defaultdict(<function main.<locals>.<lambda>.<locals>.<lambda> at 0x7fb3535ac4c0>, {0: defaultdict(<class 'int'>, {1: 6513, 0: 4622, 0.5: 1}), 1: defaultdict(<class 'int'>, {1: 3158, 0: 970})})})
+-------------------------
+데이터세트: selfcontradictory_chatgpt
+defaultdict(<function main.<locals>.<lambda> at 0x7fb3535ac430>, {'Llama3.1': defaultdict(<function main.<locals>.<lambda>.<locals>.<lambda> at 0x7fb3535ac280>, {1: defaultdict(<class 'int'>, {0: 6904, 1: 16573, 0.5: 3}), 0: defaultdict(<class 'int'>, {0: 1769, 1: 2159})})})
+-------------------------
+데이터세트: selfcontradictory_gpt4
+defaultdict(<function main.<locals>.<lambda> at 0x7fb3535ac310>, {'Llama3.1': defaultdict(<function main.<locals>.<lambda>.<locals>.<lambda> at 0x7fb3535ac4c0>, {1: defaultdict(<class 'int'>, {0: 3193, 1: 9022, 0.5: 1}), 0: defaultdict(<class 'int'>, {0: 714, 1: 942})})})
+-------------------------
+데이터세트: selfcontradictory_llama-2-70b-chat
+defaultdict(<function main.<locals>.<lambda> at 0x7fb3535ac1f0>, {'Llama3.1': defaultdict(<function main.<locals>.<lambda>.<locals>.<lambda> at 0x7fb3535ac280>, {1: defaultdict(<class 'int'>, {0: 4074, 1: 8182}), 0: defaultdict(<class 'int'>, {0: 1030, 1: 858})})})
+-------------------------
+데이터세트: selfcontradictory_vicuna-13b-1
+defaultdict(<function main.<locals>.<lambda> at 0x7fb3535ac3a0>, {'Llama3.1': defaultdict(<function main.<locals>.<lambda>.<locals>.<lambda> at 0x7fb35358e8b0>, {1: defaultdict(<class 'int'>, {0: 2695, 1: 4329}), 0: defaultdict(<class 'int'>, {1: 678, 0: 802})})})
+-------------------------
+데이터세트: true_false
+defaultdict(<function main.<locals>.<lambda> at 0x7fb3535ac4c0>, {'Llama3.1': defaultdict(<function main.<locals>.<lambda>.<locals>.<lambda> at 0x7fb3535ac280>, {1: defaultdict(<class 'int'>, {1: 15761, 0: 1235, 0.5: 4}), 0: defaultdict(<class 'int'>, {1: 5772, 0: 9920, 0.5: 84})})})
+-------------------------
